@@ -1,0 +1,19 @@
+<<<<<<< HEAD
+</section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML, CSS, JavaScript</li>
+                <li>Python, C</li>
+                <li>Git & GitHub</li>
+=======
+<section>
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Gaming</li>
+                <li>Music</li>
+                <li>Photography</li>
+>>>>>>> hobbies
+            </ul>
+        </section>
